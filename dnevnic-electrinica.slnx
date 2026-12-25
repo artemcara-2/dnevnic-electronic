@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="dnevnic-electrinica.vcxproj" Id="15b42301-f7ff-4876-b7c1-1ceef6035874" />
+</Solution>

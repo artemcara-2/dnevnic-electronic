@@ -1,0 +1,47 @@
+# ===== Visual Studio / MSBuild =====
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.exe
+*.dll
+*.tlog
+*.log
+*.lastbuildstate
+*.pch
+*.ipch
+*.iobj
+*.ipdb
+*.res
+*.cache
+*.suo
+*.sdf
+*.opensdf
+
+# Промежуточные папки сборки VS (имя-хеш)
+dnevnic-.*/
+
+# ===== Пользовательские настройки VS =====
+*.vcxproj.user
+.vs/
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== ОС =====
+.DS_Store
+Thumbs.db
+
+# ===== Прочее =====
+tmp/
+temp/
+*.bak
+*.swp
+*~
